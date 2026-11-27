@@ -251,4 +251,4 @@ Este projeto foi desenvolvido para fins educacionais e de extensão universitár
 
 ---
 
-> *"Toda a Igreja levando todo o Evangelho a todo Homem em todo o Mundo"* — Declaração de Lausanne
+> *"Toda a Igreja levando todo o Evangelho a todo Homem em todo o Mundo"* — Declaração de Lausanne# ibibethesda
