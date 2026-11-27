@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Igreja Batista Bethesda - Testemunhos de Fé e Formulário de Contato">
+    <title>Testemunhos e Contato | IBI Bethesda</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/png" href="images/logo-icon.png">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container" aria-label="Navegação principal">
+            <a href="index.html" class="nav__logo" aria-label="Igreja Batista Bethesda - Página Inicial">
+                <img src="images/logo.png" alt="Logo IBI Bethesda" class="nav__logo-img">
+                <span class="nav__logo-text">IBI Bethesda</span>
+            </a>
+
+            <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menu">
+                <span class="nav__toggle-icon"></span>
+            </button>
+
+            <ul class="nav__menu" id="nav-menu" role="menubar">
+                <li role="none"><a href="index.html" class="nav__link" role="menuitem">Início</a></li>
+                <li role="none"><a href="sobre.html" class="nav__link" role="menuitem">Sobre Nós</a></li>
+                <li role="none"><a href="testemunhos-contato.html" class="nav__link nav__link--active" role="menuitem" aria-current="page">Testemunhos e Contato</a></li>
+                <li role="none"><a href="https://wa.me/5564992373307" class="nav__link nav__link--whatsapp" role="menuitem" target="_blank" rel="noopener">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    WhatsApp
+                </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Page Hero -->
+        <section class="page-hero" aria-labelledby="page-hero-title">
+            <div class="page-hero__background" aria-hidden="true">
+                <div class="cloud" aria-hidden="true"></div>
+                <div class="cloud" aria-hidden="true"></div>
+                <div class="cloud" aria-hidden="true"></div>
+            </div>
+            <div class="container page-hero__content">
+                <h1 id="page-hero-title" class="page-hero__title">Testemunhos e Contato</h1>
+                <p class="page-hero__subtitle">Histórias de transformação e canais para falar conosco</p>
+            </div>
+        </section>
+
+        <!-- Testemunhos Section -->
+        <section class="section section--testemunhos" id="testemunhos" aria-labelledby="testemunhos-title">
+            <div class="container">
+                <header class="section__header">
+                    <h2 id="testemunhos-title" class="section__title">Testemunhos de Fé</h2>
+                    <p class="section__subtitle">Histórias reais de como Deus tem transformado vidas</p>
+                </header>
+
+                <div class="testemunhos__carousel" role="region" aria-label="Carrossel de testemunhos" data-carousel>
+                    <div class="testemunhos__track" role="list">
+                        <article class="testemunho-card" role="listitem">
+                            <div class="testemunho-card__content">
+                                <blockquote class="testemunho-card__quote">
+                                    "Cheguei à IBI Bethesda em um momento muito difícil da minha vida. O acolhimento da igreja, as orações e a Palavra me fortaleceram. Hoje posso dizer que sou uma nova pessoa em Cristo."
+                                </blockquote>
+                                <footer class="testemunho-card__author">
+                                    <div class="testemunho-card__avatar" aria-hidden="true">
+                                        <span>M</span>
+                                    </div>
+                                    <div class="testemunho-card__info">
+                                        <cite class="testemunho-card__name">Maria Silva</cite>
+                                        <p class="testemunho-card__role">Membro desde 2022</p>
+                                    </div>
+                                </footer>
+                            </div>
+                        </article>
+
+                        <article class="testemunho-card" role="listitem">
+                            <div class="testemunho-card__content">
+                                <blockquote class="testemunho-card__quote">
+                                    "O ministério de jovens mudou completamente minha visão de fé. Encontrei amigos verdadeiros, mentores e um propósito. O culto de sábado se tornou o melhor momento da minha semana."
+                                </blockquote>
+                                <footer class="testemunho-card__author">
+                                    <div class="testemunho-card__avatar" aria-hidden="true">
+                                        <span>J</span>
+                                    </div>
+                                    <div class="testemunho-card__info">
+                                        <cite class="testemunho-card__name">João Pedro</cite>
+                                        <p class="testemunho-card__role">Jovem, 24 anos</p>
+                                    </div>
+                                </footer>
+                            </div>
+                        </article>
+
+                        <article class="testemunho-card" role="listitem">
+                            <div class="testemunho-card__content">
+                                <blockquote class="testemunho-card__quote">
+                                    "Como família, fomos acolhidos com muito carinho. Meus filhos amam a Escola Bíblica e nós crescemos juntos na fé. A IBI Bethesda é nossa segunda casa."
+                                </blockquote>
+                                <footer class="testemunho-card__author">
+                                    <div class="testemunho-card__avatar" aria-hidden="true">
+                                        <span>F</span>
+                                    </div>
+                                    <div class="testemunho-card__info">
+                                        <cite class="testemunho-card__name">Família Oliveira</cite>
+                                        <p class="testemunho-card__role">Membros desde 2020</p>
+                                    </div>
+                                </footer>
+                            </div>
+                        </article>
+
+                        <article class="testemunho-card" role="listitem">
+                            <div class="testemunho-card__content">
+                                <blockquote class="testemunho-card__quote">
+                                    "Participei do Natal Solidário como voluntário e vi de perto o impacto do amor prático. Ver o sorriso das crianças ao receberem seus presentes não tem preço."
+                                </blockquote>
+                                <footer class="testemunho-card__author">
+                                    <div class="testemunho-card__avatar" aria-hidden="true">
+                                        <span>A</span>
+                                    </div>
+                                    <div class="testemunho-card__info">
+                                        <cite class="testemunho-card__name">Ana Costa</cite>
+                                        <p class="testemunho-card__role">Voluntária de Projetos Sociais</p>
+                                    </div>
+                                </footer>
+                            </div>
+                        </article>
+
+                        <article class="testemunho-card" role="listitem">
+                            <div class="testemunho-card__content">
+                                <blockquote class="testemunho-card__quote">
+                                    "A visitação hospitalar me ensinou que o evangelho vai além dos muros da igreja. Levar esperança a quem está sofrendo é viver o verdadeiro cristianismo."
+                                </blockquote>
+                                <footer class="testemunho-card__author">
+                                    <div class="testemunho-card__avatar" aria-hidden="true">
+                                        <span>P</span>
+                                    </div>
+                                    <div class="testemunho-card__info">
+                                        <cite class="testemunho-card__name">Paulo Santos</cite>
+                                        <p class="testemunho-card__role">Diácono</p>
+                                    </div>
+                                </footer>
+                            </div>
+                        </article>
+                    </div>
+
+                    <button class="testemunhos__btn testemunhos__btn--prev" aria-label="Testemunho anterior" data-carousel-prev>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 18l-6-6 6-6"/>
+                        </svg>
+                    </button>
+
+                    <button class="testemunhos__btn testemunhos__btn--next" aria-label="Próximo testemunho" data-carousel-next>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 18l6-6-6-6"/>
+                        </svg>
+                    </button>
+
+                    <div class="testemunhos__dots" role="tablist" aria-label="Navegação dos testemunhos" data-carousel-dots></div>
+                </div>
+
+                <div class="testemunhos__cta">
+                    <p class="testemunhos__cta-text">Tem um testemunho para compartilhar?</p>
+                    <a href="#contato" class="btn btn--primary">Enviar Meu Testemunho</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato Section -->
+        <section class="section section--contato" id="contato" aria-labelledby="contato-title">
+            <div class="container">
+                <header class="section__header">
+                    <h2 id="contato-title" class="section__title">Entre em Contato</h2>
+                    <p class="section__subtitle">Estamos aqui para ouvir você. Envie sua mensagem, pedido de oração ou dúvida.</p>
+                </header>
+
+                <div class="contato__grid">
+                    <!-- Formulário -->
+                    <div class="contato__form-wrapper">
+                        <form class="contato__form" action="https://formspree.io/f/xyz" method="POST" data-validate novalidate>
+                            <div class="form__row">
+                                <div class="form__group">
+                                    <label for="nome" class="form__label">Nome Completo <span class="form__required" aria-hidden="true">*</span></label>
+                                    <input type="text" id="nome" name="nome" class="form__input" required autocomplete="name" placeholder="Seu nome completo">
+                                </div>
+                                <div class="form__group">
+                                    <label for="email" class="form__label">E-mail <span class="form__required" aria-hidden="true">*</span></label>
+                                    <input type="email" id="email" name="email" class="form__input" required autocomplete="email" placeholder="seu@email.com">
+                                </div>
+                            </div>
+                            <div class="form__row">
+                                <div class="form__group">
+                                    <label for="telefone" class="form__label">Telefone/WhatsApp</label>
+                                    <input type="tel" id="telefone" name="telefone" class="form__input" autocomplete="tel" placeholder="+55 64 99999-9999">
+                                </div>
+                                <div class="form__group">
+                                    <label for="assunto" class="form__label">Assunto <span class="form__required" aria-hidden="true">*</span></label>
+                                    <select id="assunto" name="assunto" class="form__select" required>
+                                        <option value="">Selecione um assunto</option>
+                                        <option value="oracao">Pedido de Oração</option>
+                                        <option value="testemunho">Compartilhar Testemunho</option>
+                                        <option value="informacoes">Informações Gerais</option>
+                                        <option value="visita">Agendar Visita</option>
+                                        <option value="outro">Outro</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form__group">
+                                <label for="mensagem" class="form__label">Mensagem <span class="form__required" aria-hidden="true">*</span></label>
+                                <textarea id="mensagem" name="mensagem" class="form__textarea" rows="5" required placeholder="Escreva sua mensagem, pedido de oração ou testemunho..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary btn--large form__submit">
+                                <span class="form__submit-text">Enviar Mensagem</span>
+                                <span class="form__submit-loading" hidden>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="spinner">
+                                        <circle cx="12" cy="12" r="10" stroke-opacity="0.25"/>
+                                        <path d="M12 2a10 10 0 0 1 10 10" stroke-opacity="1"/>
+                                    </svg>
+                                    Enviando...
+                                </span>
+                            </button>
+                            <p class="form__note" id="form-status" aria-live="polite"></p>
+                        </form>
+                    </div>
+
+                    <!-- Informações de Contato -->
+                    <div class="contato__info">
+                        <h3 class="contato__info-title">Outras Formas de Falar Conosco</h3>
+
+                        <div class="contato__cards">
+                            <a href="https://wa.me/5564992373307" class="contato__card" target="_blank" rel="noopener">
+                                <div class="contato__card-icon" aria-hidden="true">
+                                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                    </svg>
+                                </div>
+                                <div class="contato__card-content">
+                                    <h4 class="contato__card-title">WhatsApp</h4>
+                                    <p class="contato__card-text">Atendimento rápido pelo WhatsApp</p>
+                                    <span class="contato__card-detail">+55 64 99237-3307</span>
+                                </div>
+                            </a>
+
+                            <a href="mailto:ibibethesda@gmail.com" class="contato__card">
+                                <div class="contato__card-icon" aria-hidden="true">
+                                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                        <polyline points="22,6 12,13 2,6"/>
+                                    </svg>
+                                </div>
+                                <div class="contato__card-content">
+                                    <h4 class="contato__card-title">E-mail</h4>
+                                    <p class="contato__card-text">Para assuntos formais e documentos</p>
+                                    <span class="contato__card-detail">ibibethesda@gmail.com</span>
+                                </div>
+                            </a>
+
+                            <a href="https://www.facebook.com/ibibethesda" class="contato__card" target="_blank" rel="noopener">
+                                <div class="contato__card-icon" aria-hidden="true">
+                                    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                                    </svg>
+                                </div>
+                                <div class="contato__card-content">
+                                    <h4 class="contato__card-title">Facebook</h4>
+                                    <p class="contato__card-text">Acompanhe nossas publicações</p>
+                                    <span class="contato__card-detail">/ibibethesda</span>
+                                </div>
+                            </a>
+
+                            <a href="https://www.instagram.com/ibibethesda1/" class="contato__card" target="_blank" rel="noopener">
+                                <div class="contato__card-icon" aria-hidden="true">
+                                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                                    </svg>
+                                </div>
+                                <div class="contato__card-content">
+                                    <h4 class="contato__card-title">Instagram</h4>
+                                    <p class="contato__card-text">Fotos, vídeos e stories diários</p>
+                                    <span class="contato__card-detail">@ibibethesda1</span>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Localização -->
+                        <div class="contato__localizacao">
+                            <h3 class="contato__info-title">Nossa Localização</h3>
+                            <address class="contato__address">
+                                <p><strong>Igreja Batista Bethesda</strong></p>
+                                <p>Rua Tocantins, Qd 13 Lt 07</p>
+                                <p>Bairro Santo Agostinho</p>
+                                <p>Rio Verde - GO</p>
+                            </address>
+                            <div class="contato__mapa" aria-label="Mapa de localização da igreja">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3732.5!2d-50.9!3d-17.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDQ4JzAwLlMiIDUwwrA1NCcwMC4wIlc!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+                                    width="100%"
+                                    height="300"
+                                    style="border:0; border-radius: var(--radius-xl);"
+                                    allowfullscreen=""
+                                    loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade"
+                                    title="Localização da Igreja Batista Bethesda no Google Maps">
+                                </iframe>
+                            </div>
+                            <a href="https://goo.gl/maps/example" class="btn btn--outline" target="_blank" rel="noopener">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                                Abrir no Google Maps
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Horários Rápidos -->
+        <section class="section section--horarios-contato" aria-labelledby="horarios-contato-title">
+            <div class="container">
+                <h3 id="horarios-contato-title" class="section__title" style="text-align: center; margin-bottom: var(--space-8);">Horários de Atendimento</h3>
+                <div class="horarios__grid">
+                    <div class="horario-card">
+                        <div class="horario-card__icon" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <h4 class="horario-card__title">Secretaria</h4>
+                        <ul class="horario-card__list">
+                            <li>Terça a Sexta: 8h às 12h / 14h às 18h</li>
+                            <li>Sábado: 8h às 12h</li>
+                        </ul>
+                    </div>
+                    <div class="horario-card">
+                        <div class="horario-card__icon" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                        </div>
+                        <h4 class="horario-card__title">WhatsApp</h4>
+                        <ul class="horario-card__list">
+                            <li>Segunda a Sábado: 8h às 20h</li>
+                            <li>Domingo: 8h às 12h</li>
+                        </ul>
+                    </div>
+                    <div class="horario-card">
+                        <div class="horario-card__icon" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                            </svg>
+                        </div>
+                        <h4 class="horario-card__title">Pastoral (Emergências)</h4>
+                        <ul class="horario-card__list">
+                            <li>Disponível 24h para emergências</li>
+                            <li>Contato via WhatsApp da igreja</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="footer__logo" aria-label="Igreja Batista Bethesda - Página Inicial">
+                        <img src="images/logo.png" alt="" class="footer__logo-img">
+                        <span class="footer__logo-text">IBI Bethesda</span>
+                    </a>
+                    <p class="footer__tagline">Igreja Batista Bethesda - Presença Digital, Comunicação e Acolhimento Comunitário</p>
+                    <div class="footer__social">
+                        <a href="https://www.facebook.com/ibibethesda" class="footer__social-link" aria-label="Facebook" target="_blank" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/ibibethesda1/" class="footer__social-link" aria-label="Instagram" target="_blank" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="https://wa.me/5564992373307" class="footer__social-link" aria-label="WhatsApp" target="_blank" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer__info">
+                    <h4 class="footer__heading">Contato</h4>
+                    <address class="footer__address">
+                        <p><strong>Endereço:</strong> Rua Tocantins, Qd 13 Lt 07, Santo Agostinho, Rio Verde - GO</p>
+                        <p><strong>E-mail:</strong> <a href="mailto:ibibethesda@gmail.com">ibibethesda@gmail.com</a></p>
+                        <p><strong>WhatsApp:</strong> <a href="https://wa.me/5564992373307">+55 64 99237-3307</a></p>
+                    </address>
+                </div>
+                <div class="footer__info">
+                    <h4 class="footer__heading">Horários de Cultos</h4>
+                    <ul class="footer__schedule">
+                        <li><time datetime="19:30">Quinta - 19h30</time> Culto de Oração</li>
+                        <li><time datetime="19:30">Sábado - 19h30</time> Culto de Jovens</li>
+                        <li><time datetime="18:00">Domingo - 18h00</time> Escola Bíblica</li>
+                        <li><time datetime="19:15">Domingo - 19h15</time> Culto de Celebração</li>
+                    </ul>
+                </div>
+                <div class="footer__info">
+                    <h4 class="footer__heading">Links Rápidos</h4>
+                    <nav class="footer__nav" aria-label="Navegação do rodapé">
+                        <ul>
+                            <li><a href="index.html">Início</a></li>
+                            <li><a href="sobre.html">Sobre Nós</a></li>
+                            <li><a href="testemunhos-contato.html">Testemunhos e Contato</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2026 Igreja Batista Bethesda. Todos os direitos reservados.</p>
+                <p class="footer__credits">Desenvolvido como Projeto de Extensão Universitária - FASUL Educacional</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

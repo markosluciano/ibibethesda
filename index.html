@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Igreja Batista Bethesda - Presença Digital, Comunicação e Acolhimento Comunitário">
+    <title>IBI Bethesda | Igreja Batista Bethesda</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/png" href="images/logo-icon.png">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container" aria-label="Navegação principal">
+            <a href="index.html" class="nav__logo" aria-label="Igreja Batista Bethesda - Página Inicial">
+                <img src="images/logo.png" alt="Logo IBI Bethesda" class="nav__logo-img">
+                <span class="nav__logo-text">IBI Bethesda</span>
+            </a>
+
+            <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menu">
+                <span class="nav__toggle-icon"></span>
+            </button>
+
+            <ul class="nav__menu" id="nav-menu" role="menubar">
+                <li role="none"><a href="index.html" class="nav__link nav__link--active" role="menuitem" aria-current="page">Início</a></li>
+                <li role="none"><a href="sobre.html" class="nav__link" role="menuitem">Sobre Nós</a></li>
+                <li role="none"><a href="testemunhos-contato.html" class="nav__link" role="menuitem">Testemunhos e Contato</a></li>
+                <li role="none"><a href="https://wa.me/5564992373307" class="nav__link nav__link--whatsapp" role="menuitem" target="_blank" rel="noopener">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    WhatsApp
+                </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero__background" aria-hidden="true">
+                <div class="cloud" aria-hidden="true"></div>
+                <div class="cloud" aria-hidden="true"></div>
+                <div class="cloud" aria-hidden="true"></div>
+            </div>
+            <div class="container hero__content">
+                <h1 id="hero-title" class="hero__title">Bem-vindos à Igreja Batista Bethesda</h1>
+                <p class="hero__subtitle">Uma comunidade de fé, acolhimento e transformação em Rio Verde - GO</p>
+                <div class="hero__actions">
+                    <a href="#cultos" class="btn btn--primary">Horários de Cultos</a>
+                    <a href="testemunhos-contato.html" class="btn btn--secondary">Entre em Contato</a>
+                </div>
+            </div>
+            <div class="hero__scroll" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M19 12l-7 7-7-7"/>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Apresentação Section -->
+        <section class="section section--apresentacao" aria-labelledby="apresentacao-title">
+            <div class="container">
+                <header class="section__header">
+                    <h2 id="apresentacao-title" class="section__title">Nossa Igreja</h2>
+                    <p class="section__subtitle">Conheça nossa história, missão e valores</p>
+                </header>
+                <div class="apresentacao__grid">
+                    <div class="apresentacao__content">
+                        <p class="apresentacao__text">A <strong>Igreja Batista Bethesda</strong> é uma comunidade cristã comprometida com a proclamação do Evangelho, o discipulado e o serviço ao próximo. Fundada com o propósito de ser um refúgio espiritual e um agente de transformação social, nossa igreja acolhe pessoas de todas as idades e origens.</p>
+                        <p class="apresentacao__text">Localizada no bairro Santo Agostinho, em Rio Verde - GO, a IBI Bethesda faz parte da Convenção das Igrejas Batistas Independentes do Brasil, mantendo sua autonomia administrativa enquanto caminhamos juntos na missão de levar o amor de Cristo a todos.</p>
+                        <a href="sobre.html" class="btn btn--outline">Saiba Mais Sobre Nós</a>
+                    </div>
+                    <div class="apresentacao__image" aria-hidden="true">
+                        <img src="images/logo.png" alt="Igreja Batista Bethesda" class="apresentacao__img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Horários de Cultos Section -->
+        <section class="section section--cultos" id="cultos" aria-labelledby="cultos-title">
+            <div class="container">
+                <header class="section__header">
+                    <h2 id="cultos-title" class="section__title">Horários de Cultos</h2>
+                    <p class="section__subtitle">Venha nos visitar e participar de nossos encontros</p>
+                </header>
+                <div class="cultos__grid">
+                    <article class="culto-card">
+                        <div class="culto-card__icon" aria-hidden="true">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3 class="culto-card__title">Quinta-feira</h3>
+                        <p class="culto-card__name">Culto de Oração</p>
+                        <time class="culto-card__time" datetime="19:30">19h30</time>
+                    </article>
+                    <article class="culto-card">
+                        <div class="culto-card__icon" aria-hidden="true">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3 class="culto-card__title">Sábado</h3>
+                        <p class="culto-card__name">Culto de Jovens</p>
+                        <time class="culto-card__time" datetime="19:30">19h30</time>
+                    </article>
+                    <article class="culto-card culto-card--featured">
+                        <div class="culto-card__icon" aria-hidden="true">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <h3 class="culto-card__title">Domingo</h3>
+                        <p class="culto-card__name">Escola Bíblica</p>
+                        <time class="culto-card__time" datetime="18:00">18h00</time>
+                        <p class="culto-card__name culto-card__name--second">Culto de Celebração</p>
+                        <time class="culto-card__time culto-card__time--second" datetime="19:15">19h15</time>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Liderança Section -->
+        <section class="section section--lideranca" aria-labelledby="lideranca-title">
+            <div class="container">
+                <header class="section__header">
+                    <h2 id="lideranca-title" class="section__title">Nossa Liderança</h2>
+                    <p class="section__subtitle">Pastores e equipe dedicados ao serviço da igreja</p>
+                </header>
+                <div class="lideranca__grid">
+                    <article class="lideranca__card">
+                        <div class="lideranca__card-image" aria-hidden="true">
+                            <div class="lideranca__placeholder"></div>
+                        </div>
+                        <div class="lideranca__card-content">
+                            <h3 class="lideranca__name">Pr. Marcos Rodrigues</h3>
+                            <p class="lideranca__role">Pastor Titular</p>
+                            <p class="lideranca__bio">Líder espiritual da IBI Bethesda, dedicado ao pastoreio, ensino da Palavra e visão missionária da igreja.</p>
+                        </div>
+                    </article>
+                    <article class="lideranca__card">
+                        <div class="lideranca__card-image" aria-hidden="true">
+                            <div class="lideranca__placeholder"></div>
+                        </div>
+                        <div class="lideranca__card-content">
+                            <h3 class="lideranca__name">Liderança Auxiliar</h3>
+                            <p class="lideranca__role">Pastores e Diáconos</p>
+                            <p class="lideranca__bio">Equipe de pastores auxiliares, diáconos e conselheiros que apoiam o ministério pastoral e o cuidado da congregação.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Notícias/Eventos Section -->
+        <section class="section section--noticias" aria-labelledby="noticias-title">
+            <div class="container">
+                <header class="section__header section__header--with-link">
+                    <div>
+                        <h2 id="noticias-title" class="section__title">Notícias e Eventos</h2>
+                        <p class="section__subtitle">Fique por dentro do que acontece na IBI Bethesda</p>
+                    </div>
+                    <a href="#" class="btn btn--text">Ver Todas</a>
+                </header>
+                <div class="noticias__grid">
+                    <article class="noticia-card">
+                        <time class="noticia-card__date" datetime="2026-11-20">20 Nov 2026</time>
+                        <h3 class="noticia-card__title">Conferência Anual de Missões</h3>
+                        <p class="noticia-card__excerpt">Participe da nossa conferência missionária com palestrantes especiais e momentos de intercessão pelas nações.</p>
+                        <a href="#" class="noticia-card__link">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    </article>
+                    <article class="noticia-card">
+                        <time class="noticia-card__date" datetime="2026-11-15">15 Nov 2026</time>
+                        <h3 class="noticia-card__title">Batismo nas Águas</h3>
+                        <p class="noticia-card__excerpt">Celebraremos batismo no próximo domingo. Inscreva-se na secretaria da igreja até sexta-feira.</p>
+                        <a href="#" class="noticia-card__link">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    </article>
+                    <article class="noticia-card">
+                        <time class="noticia-card__date" datetime="2026-11-10">10 Nov 2026</time>
+                        <h3 class="noticia-card__title">Projeto Social: Natal Solidário</h3>
+                        <p class="noticia-card__excerpt">Arrecadação de alimentos e brinquedos para famílias carentes da nossa comunidade. Sua doação faz a diferença!</p>
+                        <a href="#" class="noticia-card__link">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="footer__logo" aria-label="Igreja Batista Bethesda - Página Inicial">
+                        <img src="images/logo.png" alt="" class="footer__logo-img">
+                        <span class="footer__logo-text">IBI Bethesda</span>
+                    </a>
+                    <p class="footer__tagline">Igreja Batista Bethesda - Presença Digital, Comunicação e Acolhimento Comunitário</p>
+                    <div class="footer__social">
+                        <a href="https://www.facebook.com/ibibethesda" class="footer__social-link" aria-label="Facebook" target="_blank" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/ibibethesda1/" class="footer__social-link" aria-label="Instagram" target="_blank" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="https://wa.me/5564992373307" class="footer__social-link" aria-label="WhatsApp" target="_blank" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer__info">
+                    <h4 class="footer__heading">Contato</h4>
+                    <address class="footer__address">
+                        <p><strong>Endereço:</strong> Rua Tocantins, Qd 13 Lt 07, Santo Agostinho, Rio Verde - GO</p>
+                        <p><strong>E-mail:</strong> <a href="mailto:ibibethesda@gmail.com">ibibethesda@gmail.com</a></p>
+                        <p><strong>WhatsApp:</strong> <a href="https://wa.me/5564992373307">+55 64 99237-3307</a></p>
+                    </address>
+                </div>
+                <div class="footer__info">
+                    <h4 class="footer__heading">Horários de Cultos</h4>
+                    <ul class="footer__schedule">
+                        <li><time datetime="19:30">Quinta - 19h30</time> Culto de Oração</li>
+                        <li><time datetime="19:30">Sábado - 19h30</time> Culto de Jovens</li>
+                        <li><time datetime="18:00">Domingo - 18h00</time> Escola Bíblica</li>
+                        <li><time datetime="19:15">Domingo - 19h15</time> Culto de Celebração</li>
+                    </ul>
+                </div>
+                <div class="footer__info">
+                    <h4 class="footer__heading">Links Rápidos</h4>
+                    <nav class="footer__nav" aria-label="Navegação do rodapé">
+                        <ul>
+                            <li><a href="index.html">Início</a></li>
+                            <li><a href="sobre.html">Sobre Nós</a></li>
+                            <li><a href="testemunhos-contato.html">Testemunhos e Contato</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2026 Igreja Batista Bethesda. Todos os direitos reservados.</p>
+                <p class="footer__credits">Desenvolvido como Projeto de Extensão Universitária - FASUL Educacional</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
