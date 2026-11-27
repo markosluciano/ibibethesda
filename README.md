@@ -2,7 +2,6 @@
 
 > Site institucional moderno e minimalista para a Igreja Batista Bethesda, desenvolvido como Projeto de Extensão Universitária da FASUL Educacional.
 
-![IBI Bethesda](images/logo.png)
 
 ## 📋 Sobre o Projeto
 
